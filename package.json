@@ -9,7 +9,7 @@
     "@types/react-dom": "16.9.24",
     "classnames": "^2.2.6",
     "immer": "^9.0.6",
-    "immutable": "^4.0.0-rc.12",
+    "immutable": "^4.3.9",
     "react": "^16.8.2",
     "react-dom": "^16.8.2",
     "react-redux": "^9.0.0",
